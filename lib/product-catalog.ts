@@ -1,9 +1,13 @@
 import productsData from "@/data/products.json";
+import productsPart2 from "@/data/products-part-2.json";
+import productsPart3 from "@/data/products-part-3.json";
 import newProductsData from "@/data/new-products.json";
 import bellaProductsData from "@/data/bella-products.json";
 import type { Product } from "./product-types";
 
-const existingProducts = productsData.map((product) => ({
+export const legacyProducts = [...productsData, ...productsPart2, ...productsPart3];
+
+const existingProducts = legacyProducts.map((product) => ({
   ...product,
   isNew: false,
 }));
