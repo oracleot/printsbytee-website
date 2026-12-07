@@ -18,5 +18,59 @@
     "featured": false,
     "isNew": true,
     "createdAt": "2026-10-15T00:00:00Z"
+  },
+  {
+    "id": "pbt-051",
+    "slug": "bella-set-aso-oke-brown",
+    "name": "Bella Aso-oke set (Brown)",
+    "category": "bella-set",
+    "description": "Brown striped Aso-oke wide-leg trousers with patch pockets, paired with a white lace top and matching striped chest pocket.",
+    "price": 50,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": [
+      "/bella-set-aso-oke-brown-1.webp",
+      "/bella-set-aso-oke-brown-2.webp"
+    ],
+    "inStock": false,
+    "availabilityPending": true,
+    "detailsPending": true,
+    "notifyMeEnabled": false,
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-12-07T00:00:00Z"
+  },
+  {
+    "id": "pbt-052",
+    "slug": "bella-set-aso-oke-brown-grey",
+    "name": "Bella Aso-oke set (Brown/Grey)",
+    "category": "bella-set",
+    "description": "A white lace top with a matching chest pocket, paired with wide-leg Aso-oke trousers in brown and grey stripes.",
+    "price": 50,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": ["/bella-set-aso-oke-brown-grey-1.webp"],
+    "inStock": false,
+    "availabilityPending": true,
+    "detailsPending": true,
+    "notifyMeEnabled": false,
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-12-07T00:00:00Z"
+  },
+  {
+    "id": "pbt-053",
+    "slug": "bella-set-aso-oke-green",
+    "name": "Bella Aso-oke set (Green)",
+    "category": "bella-set",
+    "description": "Green striped Aso-oke wide-leg trousers with orange and cream accents, paired with a white lace top and matching striped chest pocket.",
+    "price": 50,
+    "sizes": ["S", "M", "L", "XL"],
+    "images": ["/bella-set-aso-oke-green-1.webp"],
+    "inStock": false,
+    "availabilityPending": true,
+    "detailsPending": true,
+    "notifyMeEnabled": false,
+    "featured": false,
+    "isNew": true,
+    "createdAt": "2026-12-07T00:00:00Z"
   }
 ]

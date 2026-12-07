@@ -1,6 +1,5 @@
 import { NextResponse } from "next/server";
-import { promises as fs } from "fs";
-import path from "path";
+import { legacyProducts } from "@/lib/product-catalog";
 
 export async function GET(
   request: Request,
@@ -8,13 +7,7 @@ export async function GET(
 ) {
   try {
     const { slug } = await params;
-    const dataDir = path.join(process.cwd(), "data");
-    const filePath = path.join(dataDir, "products.json");
-    
-    const data = await fs.readFile(filePath, "utf-8");
-    const products = JSON.parse(data);
-
-    const product = products.find((p: { slug: string }) => p.slug === slug);
+    const product = legacyProducts.find((product) => product.slug === slug);
 
     if (!product) {
       return NextResponse.json(
