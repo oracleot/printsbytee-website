@@ -1,0 +1,47 @@
+[
+  {
+    "id": "pbt-054",
+    "slug": "nora-set",
+    "name": "Nora Set",
+    "category": "nora-set",
+    "description": "A white short-sleeved top with a notched neckline, paired with black-and-white patterned trousers and a draped waist overlay.",
+    "price": 35,
+    "sizes": [],
+    "images": ["/nora-set-1.webp"],
+    "inStock": false,
+    "availabilityPending": true,
+    "notifyMeEnabled": false,
+    "featured": false,
+    "createdAt": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": "pbt-055",
+    "slug": "tiwa-set-black",
+    "name": "Tiwa Set (Black)",
+    "category": "tiwa-set",
+    "description": "A black tie-waist top with an asymmetric neckline and gathered sleeves, paired with a burgundy and cream striped midi skirt.",
+    "price": 45,
+    "sizes": [],
+    "images": ["/tiwa-set-black-1.webp"],
+    "inStock": false,
+    "availabilityPending": true,
+    "notifyMeEnabled": false,
+    "featured": false,
+    "createdAt": "2026-12-08T00:00:00Z"
+  },
+  {
+    "id": "pbt-056",
+    "slug": "tiwa-set-red",
+    "name": "Tiwa Set (Red)",
+    "category": "tiwa-set",
+    "description": "A red tie-waist top with gathered sleeves, paired with a striped midi skirt finished with red tassels.",
+    "price": 45,
+    "sizes": [],
+    "images": ["/tiwa-set-red-1.webp"],
+    "inStock": false,
+    "availabilityPending": true,
+    "notifyMeEnabled": false,
+    "featured": false,
+    "createdAt": "2026-12-08T00:00:00Z"
+  }
+]
