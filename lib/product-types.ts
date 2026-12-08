@@ -17,7 +17,9 @@ export type ProductCategory =
   | "ewa-set"
   | "hawa-bubu"
   | "arike-set"
-  | "two-in-one-dungaree";
+  | "two-in-one-dungaree"
+  | "nora-set"
+  | "tiwa-set";
 
 export interface Product {
   id: string;

@@ -3,6 +3,7 @@ import productsPart2 from "@/data/products-part-2.json";
 import productsPart3 from "@/data/products-part-3.json";
 import newProductsData from "@/data/new-products.json";
 import bellaProductsData from "@/data/bella-products.json";
+import noraTiwaProductsData from "@/data/nora-tiwa-products.json";
 import type { Product } from "./product-types";
 
 export const legacyProducts = [...productsData, ...productsPart2, ...productsPart3];
@@ -12,7 +13,7 @@ const existingProducts = legacyProducts.map((product) => ({
   isNew: false,
 }));
 
-const latestProducts = newProductsData.map((product) => ({
+const latestProducts = [...newProductsData, ...noraTiwaProductsData].map((product) => ({
   ...product,
   detailsPending: true,
   isNew: true,

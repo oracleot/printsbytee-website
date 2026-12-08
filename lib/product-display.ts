@@ -44,6 +44,8 @@ const categoryLabels: Record<ProductCategory, string> = {
   "hawa-bubu": "Hawa Bubu",
   "arike-set": "Arike Set",
   "two-in-one-dungaree": "2 in 1 Dungaree",
+  "nora-set": "Nora Set",
+  "tiwa-set": "Tiwa Set",
 };
 
 export function getProductGradient(imageKey: string): string {
