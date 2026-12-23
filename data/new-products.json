@@ -136,7 +136,7 @@
     "images": [
       "/zara_set_black.jpg"
     ],
-    "inStock": true,
+    "inStock": false,
     "availabilityPending": false,
     "notifyMeEnabled": false,
     "featured": false,
