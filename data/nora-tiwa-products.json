@@ -24,7 +24,7 @@
     "sizes": [],
     "images": ["/tiwa-set-black-1.webp"],
     "inStock": false,
-    "availabilityPending": true,
+    "availabilityPending": false,
     "notifyMeEnabled": false,
     "featured": false,
     "createdAt": "2026-12-08T00:00:00Z"
@@ -39,7 +39,7 @@
     "sizes": [],
     "images": ["/tiwa-set-red-1.webp"],
     "inStock": false,
-    "availabilityPending": true,
+    "availabilityPending": false,
     "notifyMeEnabled": false,
     "featured": false,
     "createdAt": "2026-12-08T00:00:00Z"
